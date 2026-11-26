@@ -1,17 +1,47 @@
-# ATENEA — prototipo web académico
+# ATENEA · Academic web prototype
 
-Demo estática de portafolio inspirada en el proyecto de grado técnico ATENEA. Presenta un concepto visual para un sitio de información comunitaria mediante una navegación por secciones, tarjetas editoriales y una vista adaptable a móvil.
+An accessible, responsive static website recreated as a portfolio demo from a technical graduation-project concept. Built with semantic HTML, CSS, and JavaScript.
 
-## Tecnologías
+## What it demonstrates
 
-- HTML semántico
-- CSS responsive
-- JavaScript para navegación móvil y año del pie de página
+- Responsive layout and mobile navigation
+- Semantic HTML and clear content structure
+- CSS styling for desktop and mobile screens
+- Small JavaScript interactions
 
-## Ejecutar
+## Run locally
 
-Abre `index.html` en un navegador. No necesita dependencias ni servidor.
+Open `index.html` in a browser. No dependencies or server are required.
 
-## Alcance y privacidad
+## Scope
 
-Esta versión pública es una recreación segura para portafolio. No representa una fundación real, no ofrece atención médica, legal o social, no publica estadísticas ni contactos y no recolecta datos. Los formularios, inicios de sesión, recursos externos, fechas y datos de contacto de la maqueta de origen se omitieron porque no tienen backend verificable o podrían confundirse con servicios reales. El contenido es conceptual.
+This portfolio demo is conceptual. It does not represent or provide services for a real organization, collect data, or include a backend, login, contact form, personal contact details, or third-party information.
+
+## About the author
+
+[Paulina Marín Palacio · GitHub profile](https://github.com/marinpalaciipaulina-sys)
+
+---
+
+# ATENEA · Prototipo web académico
+
+Sitio estático y adaptable a móvil, recreado para portafolio a partir del concepto de un proyecto de grado técnico. Está construido con HTML semántico, CSS y JavaScript.
+
+## Qué demuestra
+
+- Diseño adaptable y navegación móvil
+- Estructura clara con HTML semántico
+- Estilos CSS para pantallas móviles y de escritorio
+- Interacciones pequeñas con JavaScript
+
+## Ejecutar localmente
+
+Abre `index.html` en un navegador. No requiere dependencias ni servidor.
+
+## Alcance
+
+Esta demo es conceptual. No representa ni presta servicios de una organización real, no recolecta datos y no incluye backend, inicio de sesión, formulario de contacto, datos personales ni información de terceros.
+
+## Sobre la autora
+
+[Paulina Marín Palacio · perfil de GitHub](https://github.com/marinpalaciipaulina-sys)
